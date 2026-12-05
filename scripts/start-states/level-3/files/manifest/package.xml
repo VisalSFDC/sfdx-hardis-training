@@ -5,8 +5,6 @@
         <members>CrewCapacityBatchTest</members>
         <members>CrewSizeBackfillBatch</members>
         <members>CrewSizeBackfillBatchTest</members>
-        <members>InstallationScheduler</members>
-        <members>InstallationSchedulerTest</members>
         <name>ApexClass</name>
     </types>
     <types>
