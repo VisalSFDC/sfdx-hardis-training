@@ -1,0 +1,9 @@
+commandsPostDeploy:
+  - id: 07ea1328-8475-468d-be83-3ddbb67d6e9f
+    label: Add data for Handover_Item__c
+    type: data
+    command: ""
+    parameters:
+      sfdmuProject: US-041-handover-checklist
+    runOnlyOnceByOrg: true
+    context: process-deployment-only
