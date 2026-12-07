@@ -44,6 +44,16 @@ DISABLE_LINTERS:
 # such finding, so only what a learner writes can turn it red.
 SALESFORCE_CODE_ANALYZER_APEX_DISABLE_ERRORS: false
 
+# The published sfdx-hardis JSON schema does not know welcomeIconClass yet, a key
+# the VS Code extension reads to colour the Training cards of the Welcome page.
+# v8r rejects it as an additional property, so this one file is not validated.
+YAML_V8R_FILTER_REGEX_EXCLUDE: (config/\.sfdx-hardis\.yml$)
+
+# zizmor's ref-confusion audit calls the GitHub API for each `uses:` action, and
+# without a token it gets a 401 and audits nothing.
+ACTION_ZIZMOR_UNSECURED_ENV_VARIABLES:
+  - GITHUB_TOKEN
+
 # trivy downloads its vulnerability database on every run, and when the
 # download is refused it fails the whole check of a Pull Request that changed
 # nothing it scans. It still runs and reports; it no longer blocks a merge on a
